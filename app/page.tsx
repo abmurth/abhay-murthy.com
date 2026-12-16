@@ -33,8 +33,8 @@ export default function Home() {
             </h1>
             <Pronunciation />
             <p className="mt-4 leading-relaxed text-muted">
-              an incoming freshman at UC Berkeley studying EECS, Business,
-              and Bioengineering in the{" "}
+              A UC Berkeley student studying EECS, Business, and Bioengineering
+              in the{" "}
               <a
                 href="https://met.berkeley.edu"
                 target="_blank"
