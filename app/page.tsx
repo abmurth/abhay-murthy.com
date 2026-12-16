@@ -112,7 +112,7 @@ export default function Home() {
                 >
                   BPA
                 </a>{" "}
-                Nationals Winner for the SQL programming event.
+                National Winner for the SQL programming event.
               </p>
             </div>
           </div>
