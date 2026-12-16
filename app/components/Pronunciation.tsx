@@ -9,7 +9,7 @@ export default function Pronunciation() {
 
   const play = () => {
     if (!audioRef.current) {
-      const audio = new Audio("/pronunciation.mp3");
+      const audio = new Audio("/pronunciation.m4a");
       audio.onended = () => setPlaying(false);
       audio.onerror = () => setPlaying(false);
       audioRef.current = audio;
