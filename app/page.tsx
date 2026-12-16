@@ -1,5 +1,6 @@
 import Image from "next/image";
 import type { CSSProperties } from "react";
+import Pronunciation from "./components/Pronunciation";
 
 const stagger = (i: number) => ({ "--stagger": i }) as CSSProperties;
 
@@ -30,9 +31,10 @@ export default function Home() {
               Hi <span aria-hidden="true" className="mx-1">&#x1F44B;</span>{" "}
               I&apos;m Abhay,
             </h1>
+            <Pronunciation />
             <p className="mt-4 leading-relaxed text-muted">
-              an incoming freshman at UC Berkeley studying Bioengineering,
-              EECS, and Business in the{" "}
+              an incoming freshman at UC Berkeley studying EECS, Business,
+              and Bioengineering in the{" "}
               <a
                 href="https://met.berkeley.edu"
                 target="_blank"
@@ -60,6 +62,19 @@ export default function Home() {
                   Society for Neuroscience Annual Meeting 2025
                 </a>
                 .
+              </p>
+              <p>
+                Currently, I&apos;m the External Vice President at{" "}
+                <a
+                  href="https://compbioatberkeley.github.io/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="link"
+                >
+                  CompBio@Berkeley
+                </a>
+                ! Feel free to reach out if you&apos;d like to partner,
+                sponsor, or collaborate!
               </p>
               <p>
                 Throughout high school, I dabbled in a variety of competitions;

@@ -37,41 +37,32 @@ type Research = {
 
 const projects: Project[] = [
   {
-    name: "Cas9 Insertion Tolerance",
-    meta: "Jupyter Notebook · 2026",
+    name: "Generative Antibody Design",
+    meta: "PyTorch",
     blurb:
-      "Predicting which spots inside Cas9 — the protein behind CRISPR gene editing — can have a second protein tucked into them without breaking it. Trained on the position-by-position screen from Oakes et al., Nature Biotechnology (2016).",
+      "Designing the loop an antibody actually grabs its target with — both its shape in 3D and its sequence — given the rest of the antibody and the surface it has to bind. Conditional SE(3) flow matching, written from scratch in PyTorch, with a diffusion ablation and four baselines that are allowed to win. Trains on a laptop in half an hour.",
+    topics: ["generative models", "protein design", "geometric deep learning"],
+    url: "https://github.com/abmurth/aidd-generative-protein-design",
+  },
+  {
+    name: "Atrial Fibrillation from a Single-Lead ECG",
+    meta: "Python",
+    blurb:
+      "Telling an irregular heartbeat from a normal one in 30-second ECG recordings, using the PhysioNet/CinC Challenge 2017 data and its official scoring. A from-scratch beat detector, 28 hand-built features, and gradient-boosted trees; ablations show beat timing alone does most of the work.",
+    topics: ["signal processing", "machine learning", "cardiology"],
+    url: "https://github.com/abmurth/physionet-ecg-af",
+  },
+  {
+    name: "Cas9 Insertion Tolerance",
+    meta: "Jupyter Notebook",
+    blurb:
+      "Predicting which spots inside Cas9 — the protein behind CRISPR gene editing — can have a second protein tucked into them without breaking it. Trained on the position-by-position screen from Oakes et al., Nature Biotechnology (2016), with the published data's gaps reported rather than papered over.",
     topics: ["CRISPR", "protein engineering", "data analysis"],
     url: "https://github.com/abmurth/cas9-insertion-tolerance",
-  },
-  {
-    name: "Micrograd",
-    meta: "Python · 2026",
-    blurb:
-      "A tiny neural network library written from scratch, with no outside libraries — rebuilding the math that lets a model learn from its own mistakes, to understand how it actually works.",
-    topics: ["machine learning", "built from scratch"],
-    url: "https://github.com/abmurth/micrograd",
-  },
-  {
-    name: "TurnOn",
-    meta: "Python · 2024",
-    blurb:
-      "A model that listens for the phrase “turn on” and nothing else. Hooked up to a computer, it wakes the machine from sleep without anyone touching the keyboard.",
-    topics: ["speech recognition", "audio", "deep learning"],
-    url: "https://github.com/abmurth/TurnOn",
   },
 ];
 
 const research: Research[] = [
-  {
-    title: "Cerebral Aneurysm Blood-Flow Simulation",
-    org: "University of Wisconsin–Milwaukee (remote)",
-    period: "Aug – Dec 2025",
-    status: "Supervised by Dr. Roshan D'Souza",
-    blurb:
-      "Simulated how blood moves through a bulge in a brain artery, using computational fluid dynamics in ANSYS across different aneurysm geometries.",
-    topics: ["fluid dynamics", "ANSYS", "biomedical engineering"],
-  },
   {
     title:
       "A Multiscale Systems Biology Framework to Model mBDNF–proBDNF-Mediated Bifurcation Dynamics in CNS Neurotrophin Signaling",

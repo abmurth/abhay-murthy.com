@@ -16,15 +16,6 @@ export const metadata: Metadata = {
 
 const experience: ExperienceEntry[] = [
   {
-    role: "Computational Biology (CFD) Researcher",
-    org: "University of Wisconsin–Milwaukee",
-    dates: "Aug 2025 – Dec 2025",
-    location: "Remote",
-    category: "research",
-    body: "Simulated blood flow in brain aneurysm geometries with ANSYS. Supervised by Dr. Roshan D'Souza.",
-    tags: ["ANSYS", "CFD", "aneurysm modeling"],
-  },
-  {
     role: "Computational Neurobiology Research Intern",
     org: "Boston University · RISE",
     dates: "Jun 2025 – Aug 2025",
@@ -88,15 +79,13 @@ const recognition: RecognitionEntry[] = [
 const education: EducationEntry[] = [
   {
     school: "UC Berkeley — M.E.T. Program",
-    degree: "B.S. EECS + B.S. Bioengineering + B.S. Business Administration",
-    dates: "Aug 2026 – May 2030",
+    degree: "B.S. EECS + B.S. Business Administration + B.S. Bioengineering",
     body: "A prestigious and highly selective dual-degree program (~1% acceptance rate) uniting UC Berkeley's College of Engineering with the Haas School of Business. Selected as one of approximately 50 students worldwide.",
     tags: ["~1% acceptance", "~50 students worldwide", "dual degree"],
   },
   {
     school: "Liberty High School",
     degree: "High School Diploma",
-    dates: "Aug 2022 – May 2026",
     body: "Top 1% | GPA 4.0/4.0 | SAT: 1570. Varsity Soccer, DECA (Co-President), CS Club (VP of Curriculum), BPA, Math UIL, PTSA, Red Cross IHL, National Honor Society.",
     tags: ["Top 1%", "4.0 GPA", "1570 SAT"],
   },

@@ -27,7 +27,6 @@ export interface RecognitionEntry {
 export interface EducationEntry {
   school: string;
   degree: string;
-  dates: string;
   body: string;
   tags: string[];
 }
@@ -97,7 +96,7 @@ function DropdownItem({
   title: string;
   titleSuffix?: string;
   sub?: string;
-  dates: string;
+  dates?: string;
   body: string;
   tags?: string[];
   index: number;
@@ -116,7 +115,7 @@ function DropdownItem({
             ) : null}
           </p>
           {sub ? <p className="mt-0.5 text-sm text-faint">{sub}</p> : null}
-          <p className="detail mt-1">{dates}</p>
+          {dates ? <p className="detail mt-1">{dates}</p> : null}
         </div>
         <Chevron />
       </summary>
@@ -248,7 +247,6 @@ export default function Sections({
                 dotColor={neutralDot}
                 title={entry.school}
                 sub={entry.degree}
-                dates={entry.dates}
                 body={entry.body}
                 tags={entry.tags}
                 index={i * 0.5}
