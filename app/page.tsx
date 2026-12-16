@@ -50,21 +50,7 @@ export default function Home() {
                 I&apos;m interested in working on problems in BioML, neural
                 modeling, and product development to advance healthcare &mdash;
                 both the treatments we build and the ways they actually reach
-                people. Recently, I modeled BDNF signaling in the CNS to find
-                a preliminary biomarker for neurodegeneration, which was
-                presented at the{" "}
-                <a
-                  href="https://www.sfn.org/meetings/neuroscience-2025"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="link"
-                >
-                  Society for Neuroscience Annual Meeting 2025
-                </a>
-                .
-              </p>
-              <p>
-                Currently, I&apos;m the External Vice President at{" "}
+                people. Currently, I&apos;m the External Vice President at{" "}
                 <a
                   href="https://compbioatberkeley.github.io/"
                   target="_blank"
@@ -73,66 +59,61 @@ export default function Home() {
                 >
                   CompBio@Berkeley
                 </a>
-                ! Feel free to reach out if you&apos;d like to partner,
-                sponsor, or collaborate!
+                , where I&apos;m working with{" "}
+                <a
+                  href="https://neuroagetx.com"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="link"
+                >
+                  NeuroAge Therapeutics
+                </a>{" "}
+                on multi-omic aging clocks for dementia. Feel free to reach out
+                if you&apos;d like to partner, sponsor, or collaborate with the
+                club!
               </p>
-              <div>
-                <p>
-                  In the past, I dabbled in a variety of competitions. I have:
-                </p>
-                <ul className="mt-2 list-none space-y-1.5 p-0 [&>li]:flex [&>li]:gap-2.5 [&>li]:leading-relaxed">
-                  <li>
-                    <span aria-hidden="true" className="text-faint">
-                      &mdash;
-                    </span>
-                    <span className="min-w-0">
-                      been a Finalist in the Jane Street&ndash;sponsored{" "}
-                      <a
-                        href="https://m3challenge.siam.org"
-                        target="_blank"
-                        rel="noreferrer"
-                        className="link"
-                      >
-                        MathWorks Math Modeling Challenge
-                      </a>
-                    </span>
-                  </li>
-                  <li>
-                    <span aria-hidden="true" className="text-faint">
-                      &mdash;
-                    </span>
-                    <span className="min-w-0">
-                      won{" "}
-                      <a
-                        href="https://www.deca.org"
-                        target="_blank"
-                        rel="noreferrer"
-                        className="link"
-                      >
-                        DECA
-                      </a>{" "}
-                      ICDC
-                    </span>
-                  </li>
-                  <li>
-                    <span aria-hidden="true" className="text-faint">
-                      &mdash;
-                    </span>
-                    <span className="min-w-0">
-                      won{" "}
-                      <a
-                        href="https://bpa.org"
-                        target="_blank"
-                        rel="noreferrer"
-                        className="link"
-                      >
-                        BPA
-                      </a>{" "}
-                      Nationals for the SQL programming event
-                    </span>
-                  </li>
-                </ul>
-              </div>
+              <p>
+                Previously, I modeled BDNF signaling in the CNS to find a
+                preliminary biomarker for neurodegeneration, which was presented
+                at the{" "}
+                <a
+                  href="https://www.sfn.org/meetings/neuroscience-2025"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="link"
+                >
+                  Society for Neuroscience Annual Meeting 2025
+                </a>
+                . I&apos;ve also dabbled in a variety of competitions; notably,
+                I was a Finalist in the Jane Street&ndash;sponsored{" "}
+                <a
+                  href="https://m3challenge.siam.org"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="link"
+                >
+                  MathWorks Math Modeling Challenge
+                </a>
+                , a{" "}
+                <a
+                  href="https://www.deca.org"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="link"
+                >
+                  DECA
+                </a>{" "}
+                ICDC Winner, and a{" "}
+                <a
+                  href="https://bpa.org"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="link"
+                >
+                  BPA
+                </a>{" "}
+                Nationals Winner for the SQL programming event.
+              </p>
             </div>
           </div>
 
