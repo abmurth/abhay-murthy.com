@@ -77,8 +77,8 @@ export default function Home() {
                 sponsor, or collaborate!
               </p>
               <p>
-                Throughout high school, I dabbled in a variety of competitions;
-                notably, I was a Finalist in the Jane Street&ndash;sponsored{" "}
+                In the past, I dabbled in a variety of competitions; notably, I
+                was a Finalist in the Jane Street&ndash;sponsored{" "}
                 <a
                   href="https://m3challenge.siam.org"
                   target="_blank"
